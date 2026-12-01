@@ -41,20 +41,6 @@ Hi, I'm **Shanthakumar Nilaxshan**, a passionate **HND IT (Software Engineering)
 
 ---
 
-## 📂 Project Structure
-
-```text
-Nilaxshan0002.github.io/
-│
-├── index.html              # Main portfolio file
-├── Nilaxshan.jpg           # Profile picture
-├── README.md               # This file
-│
-└── images/
-    ├── events/             # Event photos (event 1–5)
-    ├── food fest/          # Food fest photos
-    ├── project/            # IEXPO / project photos
-    └── sports/             # Cricket tournament photos
 📌 Featured Projects
 Project	Technologies	Live Demo
 Books Shop E-Commerce	HTML5, CSS3, JavaScript, Tailwind	Live
@@ -86,3 +72,18 @@ CP/GP/Kathiresan National College, Nawalapitiya (2019)
 
 📄 License
 © 2026 Shanthakumar Nilaxshan. All rights reserved.
+
+## 📂 Project Structure
+
+```text
+Nilaxshan0002.github.io/
+│
+├── index.html              # Main portfolio file
+├── Nilaxshan.jpg           # Profile picture
+├── README.md               # This file
+│
+└── images/
+    ├── events/             # Event photos (event 1–5)
+    ├── food fest/          # Food fest photos
+    ├── project/            # IEXPO / project photos
+    └── sports/             # Cricket tournament photos
