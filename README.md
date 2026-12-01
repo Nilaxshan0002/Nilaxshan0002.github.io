@@ -43,14 +43,15 @@ Hi, I'm **Shanthakumar Nilaxshan**, a passionate **HND IT (Software Engineering)
 
 📌 Featured Projects
 Project	Technologies	Live Demo
-Books Shop E-Commerce	HTML5, CSS3, JavaScript, Tailwind	Live
-Books Shop E-Commerce (Next.js)	Next.js, TypeScript, React, Tailwind	Live
-Cars & Bike Show Website	React, TypeScript, Vite, Tailwind	Live
-City Builder Website	React 19, TypeScript, TanStack Start	Live
-Clothing Section	HTML5, CSS3, JavaScript	Live
-Men's Outfit Website	React, TypeScript, Vite, Netlify	Live
-Safari Management System	HTML5, CSS3, JavaScript	Live
-ABC Hospital Virtual Appointment	PHP, MySQL, Bootstrap	Localhost only
+Books Shop E-Commerce	HTML5, CSS3, JavaScript, Tailwind CSS	Live Demo
+Books Shop E-Commerce (Next.js)	Next.js, TypeScript, React, Tailwind CSS	Live Demo
+Cars & Bike Show Website	React, TypeScript, Vite, Tailwind CSS	Live Demo
+City Builder Website	React 19, TypeScript, TanStack Start	Live Demo
+Clothing Section	HTML5, CSS3, JavaScript	Live Demo
+Men's Outfit Website	React, TypeScript, Vite, Netlify	Live Demo
+Safari Management System	HTML5, CSS3, JavaScript	Live Demo
+ABC Hospital Virtual Appointment	PHP, MySQL, Bootstrap	Localhost Only
+
 🎓 Education
 HND in Information Technology – Software Engineering
 British College of Applied Studies (BCAS), Kandy Campus (2025–2026)
